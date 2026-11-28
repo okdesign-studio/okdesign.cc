@@ -1983,6 +1983,18 @@ $(document).ready(function() {
         });
     });
 </script>
+<!-- GA: contact form submit -> generate_lead -->
+<script>
+    (function () {
+        var form = document.querySelector('form.form-cta');
+        if (!form) return;
+        form.addEventListener('submit', function () {
+            if (typeof gtag === 'function') {
+                gtag('event', 'generate_lead', { form_name: 'contact', transport_type: 'beacon' });
+            }
+        });
+    })();
+</script>
 </body>
 
 </html>
