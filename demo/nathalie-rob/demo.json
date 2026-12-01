@@ -3,14 +3,14 @@
   "slug": "nathalie-rob",
   "id": "invite-gate",
   "size": "a6-flush",
-  "stock": "pastel-board-700",
+  "stock": "cotton-450",
   "finish": "none",
   "project": "Nathalie & Rob · wedding invitation",
   "client": "Nathalie & Rob",
   "meta": "Gatefold invitation by OK Design",
   "note": "",
-  "version": "Gatefold A5",
-  "date": "2026-11-16",
+  "version": "Gatefold A5 · V3 champagne",
+  "date": "2026-12-01",
   "email": "hello@okdesign.cc",
   "art": {
     "front": "outside.jpg",
@@ -24,12 +24,12 @@
     "x": -0.25,
     "y": 100,
     "d": 22,
-    "edge": "#93736c"
+    "edge": "#8f7853"
   },
   "card": "credit",
   "share": {
     "title": "Nathalie & Rob, gatefold wedding invitation in 3D, by OK Design",
-    "description": "Gatefold wedding invitation for Nathalie & Rob, 27.07.2027, Lago Tervuren. Designed by OK Design.",
+    "description": "Gatefold wedding invitation for Nathalie & Rob, 27.07.2027, Lago Tervuren. Two versions, champagne palette. Designed by OK Design.",
     "ogTitle": "Nathalie & Rob · gatefold wedding invitation",
     "ogDescription": "27.07.2027 · Lago Tervuren. Designed by OK Design."
   },
@@ -37,6 +37,21 @@
     "name": "Gatefold invitation",
     "size": "210 × 148 → 105 × 148 mm, doors meet"
   },
+  "versions": [
+    {
+      "key": "a",
+      "label": "Version A",
+      "time": "12:00 – 22:00",
+      "back": "inside.jpg"
+    },
+    {
+      "key": "b",
+      "label": "Version B",
+      "time": "17:00 – 22:00",
+      "back": "inside-b.jpg"
+    }
+  ],
+  "download": "https://drive.google.com/drive/folders/1gerEFDjVHcfspeGDa8zc9NMF3nwfecvG?usp=sharing",
   "created": "2026-11-15T22:08:46+01:00",
-  "updated": "2026-11-17T15:29:15.901Z"
+  "updated": "2026-12-01T03:00:00+01:00"
 }
