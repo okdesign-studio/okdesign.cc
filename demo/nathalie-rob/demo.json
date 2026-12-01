@@ -13,13 +13,13 @@
   "date": "2026-12-01",
   "email": "hello@okdesign.cc",
   "art": {
-    "front": "outside.jpg",
-    "back": "inside.jpg"
+    "front": "outside-v3.jpg",
+    "back": "inside-a-v3.jpg"
   },
   "bookPages": {},
   "links": [],
   "sticker": {
-    "src": "sticker.png",
+    "src": "sticker-v3.png",
     "panel": "door-l",
     "x": -0.25,
     "y": 100,
@@ -42,13 +42,13 @@
       "key": "a",
       "label": "Version A",
       "time": "12:00 – 22:00",
-      "back": "inside.jpg"
+      "back": "inside-a-v3.jpg"
     },
     {
       "key": "b",
       "label": "Version B",
       "time": "17:00 – 22:00",
-      "back": "inside-b.jpg"
+      "back": "inside-b-v3.jpg"
     }
   ],
   "download": "https://drive.google.com/drive/folders/1gerEFDjVHcfspeGDa8zc9NMF3nwfecvG?usp=sharing",

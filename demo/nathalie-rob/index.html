@@ -122,13 +122,13 @@
   "date": "2026-12-01",
   "email": "hello@okdesign.cc",
   "art": {
-    "front": "outside.jpg",
-    "back": "inside.jpg"
+    "front": "outside-v3.jpg",
+    "back": "inside-a-v3.jpg"
   },
   "bookPages": {},
   "links": [],
   "sticker": {
-    "src": "sticker.png",
+    "src": "sticker-v3.png",
     "panel": "door-l",
     "x": -0.25,
     "y": 100,
@@ -147,8 +147,8 @@
     "size": "210 × 148 → 105 × 148 mm, doors meet"
   },
   "versions": [
-    { "key": "a", "label": "Version A", "time": "12:00 – 22:00", "back": "inside.jpg" },
-    { "key": "b", "label": "Version B", "time": "17:00 – 22:00", "back": "inside-b.jpg" }
+    { "key": "a", "label": "Version A", "time": "12:00 – 22:00", "back": "inside-a-v3.jpg" },
+    { "key": "b", "label": "Version B", "time": "17:00 – 22:00", "back": "inside-b-v3.jpg" }
   ],
   "download": "https://drive.google.com/drive/folders/1gerEFDjVHcfspeGDa8zc9NMF3nwfecvG?usp=sharing",
   "created": "2026-11-15T22:08:46+01:00",
@@ -228,7 +228,7 @@
     studio.stage.scene.traverse(function (o) { if (o.isDirectionalLight && o !== studio.stage.key) o.color.set('#ffffff'); });
     studio.stage.renderer.toneMappingExposure = 1.03;
     studio.stage.invalidate();
-    var other = new Image(); other.src = cur === 'a' ? 'inside-b.jpg' : 'inside.jpg';
+    var other = new Image(); other.src = cur === 'a' ? 'inside-b-v3.jpg' : 'inside-a-v3.jpg';
 
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
