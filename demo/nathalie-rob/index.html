@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://okdesign.cc/demo/nathalie-rob/">
 <meta property="og:title" content="Nathalie &amp; Rob · gatefold wedding invitation">
 <meta property="og:description" content="27.07.2027 · Lago Tervuren. Designed by OK Design.">
-<meta property="og:image" content="https://okdesign.cc/demo/nathalie-rob/og-v3.jpg">
+<meta property="og:image" content="https://okdesign.cc/demo/nathalie-rob/og-v4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,37 +26,46 @@
 .pl-credit { display: none !important; }
 
 .nr-legend {
-  position: fixed; z-index: 3001; left: 18px; top: 112px; width: 300px; box-sizing: border-box;
-  padding: 16px 18px 14px; border-radius: 14px; background: #fbf8f2; color: #4a4137;
-  box-shadow: 0 18px 44px rgba(0,0,0,.38); font: 400 12px/1.5 'DM Sans', Figtree, Arial, sans-serif;
-  transition: opacity .35s ease, transform .35s ease;
+  position: fixed; z-index: 3001; left: 18px; top: 112px; width: 304px; box-sizing: border-box;
+  padding: 22px 22px 20px; border-radius: 18px; background: #fcf8f3; color: #4b3d35;
+  box-shadow: 0 1px 0 rgba(255,255,255,.6) inset, 0 24px 60px rgba(0,0,0,.42), 0 2px 8px rgba(0,0,0,.18);
+  font: 400 12px/1.45 'DM Sans', Figtree, Arial, sans-serif;
+  transition: opacity .4s ease, transform .4s cubic-bezier(.2,.7,.2,1);
 }
-.nr-legend[hidden] { display: block; opacity: 0; transform: translateY(-8px); pointer-events: none; }
-.nr-legend h3 { margin: 0 0 6px; font: 500 10.5px/1 'DM Sans', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #9c8258; }
-.nr-legend h3 + h3, .nr-type + h3 { margin-top: 14px; }
-.nr-type { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: baseline; }
-.nr-type b { font-weight: 400; color: #4a4137; }
-.nr-type .f1 { font: 400 22px/1 'Felidae Plus', serif; }
-.nr-type .f2 { font: 500 15px/1 'DM Sans', sans-serif; }
-.nr-type span { color: #7d6f5f; font-size: 11.5px; }
-.nr-sw { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 7px; }
-.nr-sw i { display: block; height: 30px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(74,65,55,.12); }
-.nr-sw small { display: block; margin-top: 5px; font-size: 9.5px; line-height: 1.3; color: #5b5046; }
-.nr-sw small em { font-style: normal; color: #9c8258; }
+.nr-legend::before { content: ''; position: absolute; inset: 7px; border: 1px solid rgba(198,163,131,.38); border-radius: 12px; pointer-events: none; }
+.nr-legend[hidden] { display: block; opacity: 0; transform: translateY(-10px) scale(.98); pointer-events: none; }
+.nr-k { margin: 0; font: 500 9.5px/1 'DM Sans', sans-serif; letter-spacing: .28em; text-transform: uppercase; color: #a3805f; }
+.nr-t { display: flex; align-items: baseline; gap: 6px; margin: 9px 0 0; font: 400 27px/1 'Felidae Plus', serif; color: #4b3d35; letter-spacing: .01em; }
+.nr-t svg { width: 24px; height: 22px; align-self: center; margin: 0 1px; }
+.nr-rule { width: 30px; height: 1px; margin: 14px 0 16px; background: #c6a383; }
+.nr-strip { display: grid; grid-template-columns: repeat(8, 1fr); height: 42px; border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px rgba(75,61,53,.08); }
+.nr-strip i { display: block; }
+.nr-list { display: grid; grid-template-columns: 1fr 1fr; gap: 9px 14px; margin: 14px 0 0; padding: 0; list-style: none; }
+.nr-list li { display: grid; grid-template-columns: 12px 1fr; column-gap: 8px; align-items: center; cursor: copy; }
+.nr-list li i { grid-row: span 2; width: 12px; height: 12px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(75,61,53,.16); }
+.nr-list b { font-weight: 500; font-size: 11.5px; line-height: 1.2; color: #4b3d35; }
+.nr-list span { font: 400 10px/1.3 'DM Sans', sans-serif; letter-spacing: .06em; color: #a3805f; }
+.nr-list li.is-copied span { color: #4b3d35; }
+.nr-type { display: grid; gap: 9px; margin-top: 16px; padding-top: 15px; border-top: 1px solid rgba(198,163,131,.35); }
+.nr-type div { display: grid; grid-template-columns: 86px 1fr; align-items: baseline; }
+.nr-type .f1 { font: 400 23px/1 'Felidae Plus', serif; color: #4b3d35; }
+.nr-type .f2 { font: 500 14.5px/1 'DM Sans', sans-serif; color: #4b3d35; }
+.nr-type span { font-size: 11px; color: #7f6a5d; }
 .nr-legend-x {
-  position: absolute; right: 8px; top: 8px; width: 26px; height: 26px; border: 0; border-radius: 50%;
-  background: transparent; color: #9c8258; font: 400 18px/26px Arial, sans-serif; cursor: pointer;
+  position: absolute; z-index: 1; right: 14px; top: 14px; width: 28px; height: 28px; border: 0; border-radius: 50%;
+  background: transparent; color: #a3805f; cursor: pointer; display: grid; place-items: center; transition: background .25s;
 }
-.nr-legend-x:hover { background: #f2eadc; }
+.nr-legend-x svg { width: 12px; height: 12px; }
+.nr-legend-x:hover { background: #f7eee6; }
 .nr-pill {
-  position: fixed; z-index: 3001; left: 18px; top: 112px; display: inline-flex; gap: 8px; align-items: center;
-  height: 32px; padding: 0 13px 0 10px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px;
+  position: fixed; z-index: 3001; left: 18px; top: 112px; display: inline-flex; gap: 9px; align-items: center;
+  height: 34px; padding: 0 14px 0 9px; border: 1px solid rgba(255,255,255,.16); border-radius: 999px;
   background: rgba(16,16,17,.84); color: #fff; font: 600 12px/1 Outfit, Figtree, Arial, sans-serif;
   backdrop-filter: blur(12px); cursor: pointer;
 }
 .nr-pill[hidden] { display: none; }
 .nr-pill i { display: inline-flex; }
-.nr-pill i b { width: 10px; height: 10px; margin-right: -3px; border-radius: 50%; box-shadow: 0 0 0 1.5px #101011; }
+.nr-pill i b { width: 12px; height: 12px; margin-right: -4px; border-radius: 50%; box-shadow: 0 0 0 1.5px #101011; }
 
 .nr-panel {
   position: fixed; z-index: 3001; right: 18px; bottom: 18px; width: 272px; box-sizing: border-box; padding: 14px;
@@ -74,13 +83,13 @@
 .nr-vers button b { font-size: 12px; font-weight: 700; letter-spacing: .04em; }
 .nr-vers button span { font-size: 15px; font-weight: 600; white-space: nowrap; }
 .nr-vers button:hover { border-color: rgba(255,255,255,.32); color: #fff; }
-.nr-vers button[aria-pressed="true"] { border-color: #bba47e; background: rgba(187,164,126,.2); color: #fff; }
-.nr-vers button[aria-pressed="true"] b { color: #d8c49e; }
+.nr-vers button[aria-pressed="true"] { border-color: #c6a383; background: rgba(198,163,131,.2); color: #fff; }
+.nr-vers button[aria-pressed="true"] b { color: #e5c2af; }
 .nr-dl {
   display: flex; gap: 9px; align-items: center; justify-content: center; height: 40px; border-radius: 10px;
-  background: #bba47e; color: #1d1913; font-size: 13px; font-weight: 700; text-decoration: none; transition: background .25s;
+  background: #c6a383; color: #2a211c; font-size: 13px; font-weight: 700; text-decoration: none; transition: background .25s;
 }
-.nr-dl:hover { background: #cdb78f; }
+.nr-dl:hover { background: #d4b597; }
 .nr-dl svg { width: 16px; height: 16px; flex: none; }
 .nr-note { margin-top: 8px !important; font-size: 11px; line-height: 1.4; color: rgba(255,255,255,.5); }
 .nr-by { margin-top: 10px !important; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.1); font-size: 11px; color: rgba(255,255,255,.5); }
@@ -88,8 +97,7 @@
 
 @media (min-width: 900px) and (max-width: 1399px) { .nr-panel { bottom: 84px; } }
 @media (max-width: 899px) {
-  .nr-legend { left: 10px; right: 10px; top: 96px; width: auto; padding: 14px 14px 12px; }
-  .nr-legend { max-width: 420px; }
+  .nr-legend { left: 10px; right: 10px; top: 96px; width: auto; max-width: 400px; padding: 20px 20px 18px; }
   .nr-pill { left: 10px; top: 96px; }
   .nr-panel {
     left: 10px; right: 10px; bottom: 74px; width: auto; padding: 8px; display: grid;
@@ -122,18 +130,18 @@
   "date": "2026-12-01",
   "email": "hello@okdesign.cc",
   "art": {
-    "front": "outside-v3.jpg",
-    "back": "inside-a-v3.jpg"
+    "front": "outside-v4.jpg",
+    "back": "inside-a-v4.jpg"
   },
   "bookPages": {},
   "links": [],
   "sticker": {
-    "src": "sticker-v3.png",
+    "src": "sticker-v4.png",
     "panel": "door-l",
     "x": -0.25,
     "y": 100,
     "d": 22,
-    "edge": "#8f7853"
+    "edge": "#9a7658"
   },
   "card": "credit",
   "share": {
@@ -147,8 +155,8 @@
     "size": "210 × 148 → 105 × 148 mm, doors meet"
   },
   "versions": [
-    { "key": "a", "label": "Version A", "time": "12:00 – 22:00", "back": "inside-a-v3.jpg" },
-    { "key": "b", "label": "Version B", "time": "17:00 – 22:00", "back": "inside-b-v3.jpg" }
+    { "key": "a", "label": "Version A", "time": "12:00 – 22:00", "back": "inside-a-v4.jpg" },
+    { "key": "b", "label": "Version B", "time": "17:00 – 22:00", "back": "inside-b-v4.jpg" }
   ],
   "download": "https://drive.google.com/drive/folders/1gerEFDjVHcfspeGDa8zc9NMF3nwfecvG?usp=sharing",
   "created": "2026-11-15T22:08:46+01:00",
@@ -163,26 +171,19 @@
 <script src="/viewer/viewer.js"></script>
 
 <aside class="nr-legend" id="nrLegend" aria-label="Colour palette and typography">
-  <button type="button" class="nr-legend-x" id="nrLegendX" aria-label="Hide palette">×</button>
-  <h3>Typography</h3>
+  <button type="button" class="nr-legend-x" id="nrLegendX" aria-label="Hide palette"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8"/></svg></button>
+  <p class="nr-k">Palette &amp; type</p>
+  <p class="nr-t">Nathalie<svg viewBox="0 0 178 168" aria-hidden="true"><path fill="#C6A383" d="M43.7 123.4C41.1 123.4 39.6 122.2 39.1 119.7C38.4 115.8 38 112.3 38 109C38 94.1 47.1 83.7 65.2 78C74.9 75 85.6 72.5 97.4 70.5C107.3 68.8 117 66.6 126.5 64C136 61.4 144.5 57.7 151.9 52.9C159.4 48 164.8 41.3 168.2 32.6C169.1 30.5 170.6 29.5 172.8 29.5C173.3 29.5 173.9 29.6 174.5 29.8C176.5 30.6 177.5 32.1 177.5 34.2C177.5 34.8 177.4 35.4 177.2 35.9C173.1 46.2 166.9 54.2 158.7 59.8C150.5 65.5 141.2 69.9 130.8 72.8C120.4 75.6 109.9 78 99.3 79.9C89.2 81.7 79.9 83.8 71.6 86.2C63.3 88.7 57.2 92 53.4 96.2C49.6 100.4 47.8 105.3 47.8 111C47.8 113.1 48 115.4 48.4 117.7L48.5 118.8C48.5 121.3 47.2 122.8 44.7 123.3L43.7 123.4ZM37.9 167.8C28.2 167.8 20 164 13.2 156.5C4.6 145.8 0.3 132.4 0.3 116.5C0.3 104.5 3.4 93 9.8 81.8C18.6 68.2 32.9 59.4 52.9 55.6L50.7 53C48.1 50.3 46 47.6 44.3 45C42.1 41.4 41 36.9 41 31.5C41 25.6 42.5 20.2 45.3 15.4C48.6 10 52.8 5.8 57.9 2.8C61.4 1.1 64.8 0.2 68 0.2C69.7 0.2 71.4 0.4 73 0.9C77.8 2.4 81.9 5.2 85.2 9.3C89.3 14.4 91.3 21 91.3 29.1C91.3 30.4 91.3 31.7 91.1 33C91 34.3 90.5 35.4 89.6 36.2C88.8 37 87.8 37.4 86.5 37.4C85.1 37.4 83.9 36.9 82.9 35.9C82 34.9 81.6 33.8 81.6 32.4L81.8 28.2C81.8 26.9 81.7 25.8 81.6 24.7C80.8 16.8 78 12.9 73.3 12.9C71 12.9 68.2 13.8 65 15.7C62.1 17.3 59.8 19.6 57.9 22.7C56.3 25.4 55.6 28.4 55.6 31.5C55.6 36.1 56.6 40.7 58.6 45.3C60.3 49 62.9 52.2 66.6 55C67.9 55.9 68.5 57.3 68.5 59C68.5 59.9 68.2 60.8 67.5 61.7C66.6 62.8 65.5 63.5 64.1 63.6C54.4 64.3 46.2 66.6 39.7 70.7C33.2 74.7 27.4 81 22.2 89.5C17.3 98.1 14.8 107.2 14.8 116.7C14.8 128.9 18 139.1 24.4 147.3C29.8 153.9 34 157.5 37.1 157.9C40.2 158.2 42.1 158.4 42.6 158.4C47.8 158.4 53.7 156 60.6 151.2C64.6 148.4 68.3 144.8 71.6 140.3C74.8 135.7 77.1 130.6 78.3 124.9C78.8 122.6 79.1 120.2 79.1 117.7C79.1 110.7 76.8 103.3 72.1 95.4C71.6 94.6 71.3 93.7 71.3 92.9C71.3 91.1 72.1 89.8 73.5 88.8C74.4 88.2 75.3 87.9 76.2 87.9C77.8 87.9 79.1 88.7 80.1 90.1C84.2 96.6 86.6 102.1 87.4 106.7C88.2 111.3 88.7 115 88.7 117.8C88.7 120.9 88.3 123.9 87.7 126.9C86.1 133.9 83.4 140.1 79.4 145.7C75.5 151.2 71 155.7 65.9 159.1C57.6 164.7 50.9 167.6 45.8 167.6C40.8 167.7 38.1 167.8 37.9 167.8Z"/></svg>Rob</p>
+  <div class="nr-rule"></div>
+  <div class="nr-strip" aria-hidden="true"><i style="background:#FCF8F3"></i><i style="background:#F7EEE6"></i><i style="background:#E5C2AF"></i><i style="background:#C6A383"></i><i style="background:#A3805F"></i><i style="background:#7F6A5D"></i><i style="background:#4B3D35"></i><i style="background:#A8B5A0"></i></div>
+  <ul class="nr-list"><li data-hex="#FCF8F3" title="Copy #FCF8F3"><i style="background:#FCF8F3"></i><b>Ivory</b><span>#FCF8F3</span></li><li data-hex="#F7EEE6" title="Copy #F7EEE6"><i style="background:#F7EEE6"></i><b>Blush</b><span>#F7EEE6</span></li><li data-hex="#E5C2AF" title="Copy #E5C2AF"><i style="background:#E5C2AF"></i><b>Peach</b><span>#E5C2AF</span></li><li data-hex="#C6A383" title="Copy #C6A383"><i style="background:#C6A383"></i><b>Champagne</b><span>#C6A383</span></li><li data-hex="#A3805F" title="Copy #A3805F"><i style="background:#A3805F"></i><b>Caramel</b><span>#A3805F</span></li><li data-hex="#7F6A5D" title="Copy #7F6A5D"><i style="background:#7F6A5D"></i><b>Taupe</b><span>#7F6A5D</span></li><li data-hex="#4B3D35" title="Copy #4B3D35"><i style="background:#4B3D35"></i><b>Espresso</b><span>#4B3D35</span></li><li data-hex="#A8B5A0" title="Copy #A8B5A0"><i style="background:#A8B5A0"></i><b>Sage</b><span>#A8B5A0</span></li></ul>
   <div class="nr-type">
-    <b class="f1">Felidae</b><span>Names, headings and dates</span>
-    <b class="f2">DM Sans</b><span>All text · FR · NL · EN</span>
-  </div>
-  <h3>Palette · champagne</h3>
-  <div class="nr-sw">
-    <div><i style="background:#FBF8F2"></i><small>Ivory<br><em>#FBF8F2</em></small></div>
-    <div><i style="background:#F6F0E4"></i><small>Mist<br><em>#F6F0E4</em></small></div>
-    <div><i style="background:#EBE3D4"></i><small>Linen<br><em>#EBE3D4</em></small></div>
-    <div><i style="background:#BBA47E"></i><small>Champagne<br><em>#BBA47E</em></small></div>
-    <div><i style="background:#9C8258"></i><small>Gold<br><em>#9C8258</em></small></div>
-    <div><i style="background:#7D6F5F"></i><small>Taupe<br><em>#7D6F5F</em></small></div>
-    <div><i style="background:#4A4137"></i><small>Espresso<br><em>#4A4137</em></small></div>
-    <div><i style="background:#A8B5A0"></i><small>Sage<br><em>#A8B5A0</em></small></div>
+    <div><b class="f1">Felidae</b><span>Names, headings, dates</span></div>
+    <div><b class="f2">DM Sans</b><span>Text · FR · NL</span></div>
   </div>
 </aside>
 <button type="button" class="nr-pill" id="nrPill" hidden aria-controls="nrLegend">
-  <i aria-hidden="true"><b style="background:#FBF8F2"></b><b style="background:#BBA47E"></b><b style="background:#7D6F5F"></b><b style="background:#A8B5A0"></b></i>
+  <i aria-hidden="true"><b style="background:#FCF8F3"></b><b style="background:#E5C2AF"></b><b style="background:#C6A383"></b><b style="background:#7F6A5D"></b></i>
   Palette &amp; type
 </button>
 
@@ -219,16 +220,31 @@
   leg.hidden = !(saved === null ? big : saved === '1'); pill.hidden = !leg.hidden;
   document.getElementById('nrLegendX').addEventListener('click', function () { showLegend(false); });
   pill.addEventListener('click', function () { showLegend(true); });
+  // A click on a colour copies its HEX.
+  [].slice.call(document.querySelectorAll('.nr-list li')).forEach(function (li) {
+    li.addEventListener('click', function () {
+      var hx = li.dataset.hex, sp = li.querySelector('span');
+      var done = function () { sp.textContent = 'Copied'; li.classList.add('is-copied'); setTimeout(function () { sp.textContent = hx; li.classList.remove('is-copied'); }, 1100); };
+      if (navigator.clipboard) navigator.clipboard.writeText(hx).then(done, function () {});
+    });
+  });
 
   var ready = function (fn) {
     var t = setInterval(function () { var s = window.__plStudio && window.__plStudio(); if (s && s.stage) { clearInterval(t); fn(s); } }, 50);
   };
   ready(function (studio) {
-    // Neutral light so the paper and print read as in Figma: the cool rim light becomes white.
-    studio.stage.scene.traverse(function (o) { if (o.isDirectionalLight && o !== studio.stage.key) o.color.set('#ffffff'); });
-    studio.stage.renderer.toneMappingExposure = 1.03;
-    studio.stage.invalidate();
-    var other = new Image(); other.src = cur === 'a' ? 'inside-b-v3.jpg' : 'inside-a-v3.jpg';
+    // Soft, even, neutral light so the print reads as in Figma: a gentle high key light,
+    // more fill from the room, a white rim and faint shadows.
+    var st = studio.stage, key = st.key;
+    key.intensity = 1.35; key.position.set(-1.2, 10, 2.8);
+    if (key.shadow) key.shadow.intensity = 0.3;
+    st.scene.traverse(function (o) { if (o.isDirectionalLight && o !== key) { o.color.set('#ffffff'); o.intensity = 0.15; } });
+    var fill = new key.constructor('#ffffff', 0.72); fill.position.set(-0.6, 4, 9); st.scene.add(fill);
+    st.scene.environmentIntensity = 0.32;
+    if (st.shadowCatcher) st.shadowCatcher.material.opacity = 0.28;
+    st.renderer.toneMappingExposure = 1.05;
+    st.invalidate();
+    var other = new Image(); other.src = cur === 'a' ? 'inside-b-v4.jpg' : 'inside-a-v4.jpg';
 
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
