@@ -7477,8 +7477,7 @@ button.animate-btn::after,
    ИНТЕГРАЦИЯ ШАБЛОНА ASHLEY (Шрифты, Курсор, Анимации)
 ========================================== */
 
-/* 1. Подключение шрифта Outfit как в Ashley */
-@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap");
+/* 1. Шрифт Outfit подключается в assets/fonts/fonts.css: @import в середине файла браузер игнорирует */
 
 /* Применяем Outfit ко всему сайту */
 body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, textarea, button {
